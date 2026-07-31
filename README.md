@@ -215,8 +215,8 @@ Scholarship-Application/
 ## 👤 Author
 
 **Sudiksha Ingale**
-- 🐙 GitHub: [@Shree0802](https://github.com/Sudiksha29)
-- 📧 Email: [shreepatil0802@gmail.com](mailto:sudikshaingale@gmail.com)
+- 🐙 GitHub: [@Sudiksha29](https://github.com/Sudiksha29)
+- 📧 Email: [sudikshaingale@gmail.com](mailto:sudikshaingale@gmail.com)
 
 
 ---
