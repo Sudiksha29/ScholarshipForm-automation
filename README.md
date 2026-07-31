@@ -214,10 +214,10 @@ Scholarship-Application/
 
 ## 👤 Author
 
-**Shree Patil**
-- 🐙 GitHub: [@Shree0802](https://github.com/Shree0802)
-- 📧 Email: [shreepatil0802@gmail.com](mailto:shreepatil0802@gmail.com)
-- 🔗 Live n8n Cloud Workflow: [View Workflow on n8n Cloud](https://prathameshpatil41.app.n8n.cloud/workflow/HDv4Hy3HLM1qUHkw)
+**Sudiksha Ingale**
+- 🐙 GitHub: [@Shree0802](https://github.com/Sudiksha29)
+- 📧 Email: [shreepatil0802@gmail.com](mailto:sudikshaingale@gmail.com)
+
 
 ---
 
